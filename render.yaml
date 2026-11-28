@@ -1,0 +1,25 @@
+# Render Blueprint: free Docker web service running the simulator.
+# Render > New > Blueprint > pick this repo. It asks for the values marked sync: false.
+# Note: the free plan has no persistent disk, so the SQLite database resets on every
+# restart/redeploy (the simulator regenerates its demo history on boot).
+services:
+  - type: web
+    name: tide-command
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/config
+    envVars:
+      - key: DATA_SOURCE
+        value: simulator
+      - key: PUBLIC_VIEW
+        value: "true"
+      - key: PORT
+        value: "8080"
+      - key: APP_NAME
+        value: Tide Command
+      - key: AUTH_SECRET
+        generateValue: true
+      - key: MAPBOX_TOKEN
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false

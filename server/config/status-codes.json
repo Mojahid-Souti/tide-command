@@ -1,0 +1,4 @@
+{
+  "_comment": "Device status code table (field 7). The real table is still TBD by the team. Add entries as \"code\": { \"label\": \"...\", \"level\": \"ok|warning|critical\" }. Unknown codes are shown as the raw number.",
+  "0": { "label": "OK", "level": "ok" }
+}

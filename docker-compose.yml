@@ -1,0 +1,11 @@
+services:
+  tide-command:
+    build: .
+    env_file: .env
+    ports:
+      - "8080:8080"
+    volumes:
+      - tide-data:/app/server/data
+    restart: unless-stopped
+volumes:
+  tide-data:

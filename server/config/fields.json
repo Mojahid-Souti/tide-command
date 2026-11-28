@@ -1,0 +1,11 @@
+{
+  "_comment": "Maps ThingSpeak fields to dashboard metrics. Change the field numbers here (or in Settings) if the device firmware changes. Edits made in Settings are saved to the database and take priority over this file.",
+  "water_level":   { "field": 1, "label": "Water level",       "unit": "cm" },
+  "air_temp":      { "field": 2, "label": "Air temperature",   "unit": "°C" },
+  "air_pressure":  { "field": 3, "label": "Air pressure",      "unit": "hPa" },
+  "humidity":      { "field": 4, "label": "Relative humidity", "unit": "%" },
+  "battery":       { "field": 5, "label": "Battery voltage",   "unit": "V" },
+  "valid_samples": { "field": 6, "label": "Valid samples",     "unit": "/10" },
+  "status_code":   { "field": 7, "label": "Status code",       "unit": "" },
+  "signal":        { "field": 8, "label": "Signal strength",   "unit": "raw" }
+}

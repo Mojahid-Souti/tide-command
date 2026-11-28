@@ -1,0 +1,14 @@
+{
+  "name": "tide-command",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Command-center web dashboard for the SQU tide monitoring station (ThingSpeak + Mapbox)",
+  "scripts": {
+    "setup": "npm install --prefix server && npm install --prefix web",
+    "dev": "node scripts/dev.mjs",
+    "build": "npm run build --prefix web",
+    "start": "npm start --prefix server",
+    "seed:thingspeak": "npm run seed:thingspeak --prefix server"
+  },
+  "engines": { "node": ">=20" }
+}
